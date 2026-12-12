@@ -3,10 +3,10 @@ import requests
 endpoint = 'http://127.0.0.1:8000/api/product/'
 
 data={
-    "name":"ananas",
-    "price":1.90,
-    "description":"fruit",
-     "email":"keumenialbertini@gmail.com"
+    "name":"concombre",
+    "price":3.90,
+    "description":"legume",
+    "email":"keumenialbertini@gmail.com"
 }
 
 response = requests.post(endpoint, json=data)
