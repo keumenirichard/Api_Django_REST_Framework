@@ -11,7 +11,7 @@ class ProductSerializer1(serializers.ModelSerializer):
         return self.email
     class Meta:
         model = Product
-        fields = ['id','name','email', 'price_in_euros', 'description', 'link']
+        fields ="__all__"
         #excludes =  ['created_at','updated_at']
 
     def get_price_in_euros(self,obj): # get_<field_name>
